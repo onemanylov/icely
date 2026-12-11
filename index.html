@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Icely — Calm Screen Time & App Blocker</title>
+  <style>
+    :root {
+      --bg: #eef5fc;
+      --card: rgba(255, 255, 255, 0.88);
+      --ink: #152536;
+      --muted: #516375;
+      --accent: #2c7be5;
+      --stroke: rgba(21, 37, 54, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #ffffff 0%, var(--bg) 60%, #e1edf9 100%);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 40px 20px 80px;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      background: rgba(44, 123, 229, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 38px; letter-spacing: -0.03em; margin: 0 0 10px; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 540px; margin: 0 auto; }
+    nav {
+      display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
+      margin: 22px 0 32px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      padding: 9px 17px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 4px 14px rgba(21, 37, 54, 0.05);
+    }
+    nav a.active, nav a:hover { border-color: var(--accent); color: var(--accent); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 24px;
+      padding: 28px 30px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(21, 37, 54, 0.05);
+      backdrop-filter: blur(12px);
+    }
+    h2 { margin: 0 0 12px; font-size: 22px; letter-spacing: -0.02em; }
+    h3 { margin: 20px 0 6px; font-size: 16px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(44, 123, 229, 0.25);
+    }
+    .btn:hover { opacity: 0.92; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Icely · iOS Screen Time Companion</div>
+      <h1>Icely</h1>
+      <p class="lead">Less scrolling, more time for yourself. 100% private on your iPhone.</p>
+      <nav>
+        <a href="./index.html" class="active">Overview</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </nav>
+    </header>
+    
+    <section>
+      <h2>Calm Screen Time for iPhone</h2>
+      <p>Icely helps you stay focused without harsh alarms or guilt. Block distracting apps instantly or on a schedule, track your weekly screen time rhythm, decorate your space, and hang out with your interactive 3D penguin — completely privately on your iPhone.</p>
+      <ul>
+        <li><strong>Flexible Blocking:</strong> Instant sessions, schedules, daily app limits, habits, and optional Strict Mode.</li>
+        <li><strong>Live Insights &amp; Widgets:</strong> Weekly screen time chart, Home Screen &amp; Lock Screen widgets, and Dynamic Island stopwatch for timed breaks.</li>
+        <li><strong>Cozy Customization:</strong> Custom wallpapers, color themes, card covers, stickers, timer decor, and toggleable snowfall.</li>
+        <li><strong>7 Languages:</strong> English, Russian, Spanish, Simplified Chinese, Japanese, Korean, and Croatian.</li>
+        <li><strong>100% Private:</strong> No accounts, no ads, no tracking — all Screen Time data stays strictly on your iPhone.</li>
+      </ul>
+      <a class="btn" href="./support.html">Get Support</a>
+    </section>
+
+    <footer>&copy; 2026 Icely. All rights reserved.</footer>
+  </div>
+</body>
+</html>

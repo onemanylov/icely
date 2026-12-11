@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Icely</title>
+  <style>
+    :root {
+      --bg: #eef5fc;
+      --card: rgba(255, 255, 255, 0.88);
+      --ink: #152536;
+      --muted: #516375;
+      --accent: #2c7be5;
+      --stroke: rgba(21, 37, 54, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #ffffff 0%, var(--bg) 60%, #e1edf9 100%);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 40px 20px 80px;
+      min-height: 100vh;
+    }
+    .wrap { max-width: 740px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      background: rgba(44, 123, 229, 0.12);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 38px; letter-spacing: -0.03em; margin: 0 0 10px; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 540px; margin: 0 auto; }
+    nav {
+      display: flex; justify-content: center; gap: 10px; flex-wrap: wrap;
+      margin: 22px 0 32px;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      padding: 9px 17px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+      box-shadow: 0 4px 14px rgba(21, 37, 54, 0.05);
+    }
+    nav a.active, nav a:hover { border-color: var(--accent); color: var(--accent); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--stroke);
+      border-radius: 24px;
+      padding: 28px 30px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 30px rgba(21, 37, 54, 0.05);
+      backdrop-filter: blur(12px);
+    }
+    h2 { margin: 0 0 12px; font-size: 22px; letter-spacing: -0.02em; }
+    h3 { margin: 20px 0 6px; font-size: 16px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      box-shadow: 0 8px 20px rgba(44, 123, 229, 0.25);
+    }
+    .btn:hover { opacity: 0.92; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">Icely · iOS Screen Time Companion</div>
+      <h1>Icely</h1>
+      <p class="lead">Help center, Screen Time setup guide, and support contact.</p>
+      <nav>
+        <a href="./index.html">Overview</a>
+        <a href="./support.html" class="active">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Use</a>
+      </nav>
+    </header>
+    
+    <section>
+      <h2>Support &amp; Help Center</h2>
+      <p>Have a question about Screen Time setup, blocking rules, Dynamic Island timers, or found a bug? Open a support request below and we will help you out.</p>
+      <a class="btn" href="https://github.com/onemanylov/icely/issues/new" target="_blank" rel="noopener">Contact Support / Report an Issue</a>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I enable Screen Time blocking?</h3>
+      <p>Open Icely, tap <strong>Allow Screen Time</strong> during onboarding (or from the Home screen), and confirm access with Face ID / passcode so Apple's native Family Controls can apply your schedules and daily limits.</p>
+
+      <h3>Why didn't a rule block an app right away?</h3>
+      <p>Open the <strong>Rules</strong> tab, tap your rule, and make sure at least one app, category, or website is selected and the schedule window covers the current time. You can also tap the <strong>?</strong> button at the top of the Rules tab to restart blocking.</p>
+
+      <h3>How does Strict Mode work?</h3>
+      <p>Strict Mode is an optional setting inside any rule. While active, it prevents editing, pausing, or deleting that rule until your chosen timer or schedule finishes.</p>
+
+      <h3>How do I reset my settings or delete local data?</h3>
+      <p>Open <strong>Profile → Settings → Reset app</strong> (available whenever Strict Mode is not actively locked), or uninstall Icely to permanently remove all local data from your iPhone.</p>
+    </section>
+
+    <footer>&copy; 2026 Icely. All rights reserved.</footer>
+  </div>
+</body>
+</html>
